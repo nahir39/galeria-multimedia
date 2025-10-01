@@ -28,4 +28,5 @@ npm start
 ```
 
 ## 🌐 Deploy
-El proyecto está desplegado en Vercel: [LINK_PUBLICO]
+El proyecto está desplegado en Vercel: Galeria-multimedia
+
